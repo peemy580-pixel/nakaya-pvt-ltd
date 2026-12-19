@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- Strict Security Policy: 100% local scripts ('self' only), blocks inline scripts, eval, plugins & hijacking -->
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';"
+  />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+
+  <title>NAKAYA | Cosmetics · Spices · Clothing · Malu Ambul · Polos Maluwa</title>
+  <meta name="description" content="NAKAYA — 100% අනුමත Cosmetics, පිරිසිදු ශ්‍රී ලාංකීය කුළු බඩු, ඇඳුම්, ගෙදර රසයට හැදූ මාළු ඇඹුල් සහ පොලොස් මාළුව. WhatsApp හරහා පහසුවෙන් ඇණවුම් කරන්න." />
+  <meta name="theme-color" content="#03140f" />
+  <meta property="og:title" content="NAKAYA — සියල්ල එකම තැනකින්" />
+  <meta property="og:description" content="Cosmetics · Spices · Clothing · Malu Ambul · Polos Maluwa — WhatsApp Order: +94 70 264 5068" />
+  <meta property="og:image" content="./assets/img/brand/nakaya-banner.jpg" />
+  <link rel="icon" type="image/png" href="./assets/img/brand/emblem-320.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Noto+Serif+Sinhala:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__ring"></div>
+    <img class="preloader__logo" src="./assets/img/brand/emblem-320.png" alt="" />
+    <span class="preloader__word">NAKAYA</span>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="NAKAYA Home">
+        <!-- LOGO: replace assets/img/brand/emblem-320.png to change the logo -->
+        <span class="brand__mark"><img src="./assets/img/brand/emblem-320.png" alt="NAKAYA Logo" /></span>
+        <span class="brand__text">
+          <span class="brand__name">NAKAYA</span>
+          <span class="brand__tag">සියල්ල එකම තැනකින්</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main Navigation">
+        <a href="#cosmetics" class="nav__link" data-nav="cosmetics">Cosmetics</a>
+        <a href="#spices" class="nav__link" data-nav="spices">කුළු බඩු</a>
+        <a href="#clothing" class="nav__link" data-nav="clothing">ඇඳුම්</a>
+        <a href="#malu-ambul" class="nav__link" data-nav="malu-ambul">මාළු ඇඹුල්</a>
+        <a href="#polos" class="nav__link" data-nav="polos">පොලොස්</a>
+        <a href="#order" class="nav__link nav__link--cta" data-nav="order">Order</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--wa btn--sm" href="https://wa.me/94702645068" target="_blank" rel="noopener noreferrer" data-magnetic>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.52 2 2.06 6.46 2.06 11.97c0 1.77.47 3.49 1.35 5L2 22l5.17-1.36a9.9 9.9 0 0 0 4.86 1.24h.01c5.51 0 9.97-4.46 9.97-9.97A9.93 9.93 0 0 0 12.04 2Zm5.8 14.13c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3-1.3-4.97-4.33-5.13-4.53-.14-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.05-2.48.27-.3.59-.37.8-.37l.58.01c.19 0 .44-.07.69.52.25.61.86 2.1.94 2.25.08.16.13.34.02.55-.1.2-.16.33-.31.51l-.47.55c-.16.16-.32.33-.14.64.17.31.78 1.3 1.67 2.1 1.16 1.03 2.13 1.34 2.44 1.5.31.16.48.13.67-.08.19-.2.78-.9.98-1.22.2-.31.41-.26.69-.16.28.11 1.8.85 2.11 1 .31.16.52.23.59.36.08.13.08.73-.17 1.44Z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO (THREE.JS 3D) ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--a"></div>
+        <div class="hero__glow hero__glow--b"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <span class="pill reveal"><span class="pill__dot"></span>ශ්‍රී ලාංකීය විශ්වාසනීය බහු-නිෂ්පාදන නාමය</span>
+
+          <h1 class="hero__title reveal" data-delay="1">
+            <span class="hero__word">NAKAYA</span>
+            <span class="hero__line">සුන්දරත්වයේ සිට <em>ගෙදර රසය</em> දක්වා, සියල්ල එකම තැනකින්.</span>
+          </h1>
+
+          <p class="hero__lead reveal" data-delay="2">
+            100% අනුමත Cosmetics, පිරිසිදු ශ්‍රී ලාංකීය කුළු බඩු, තත්ත්වයෙන් උසස් ඇඳුම්, සහ ගෙදර රසයට හැදූ මාළු ඇඹුල් සහ පොලොස් මාළුව — දැන් ඔබේ නිවසටම.
+          </p>
+
+          <div class="btn-row reveal" data-delay="3">
+            <a href="#worlds" class="btn btn--gold btn--lg" data-magnetic>
+              <span>Shop Now</span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#order" class="btn btn--ghost btn--lg" data-magnetic><span>Order Now</span></a>
+          </div>
+
+          <ul class="hero__trust reveal" data-delay="4">
+            <li><span class="tick">✓</span>100% අනුමත මුල් නිෂ්පාදන</li>
+            <li><span class="tick">✓</span>දිවයින පුරා බෙදාහැරීම</li>
+            <li><span class="tick">✓</span>ආරක්ෂිත WhatsApp ඇණවුම්</li>
+          </ul>
+        </div>
+
+        <div class="hero__stage reveal" data-delay="2">
+          <div class="stage3d" id="stage3d">
+            <canvas id="hero3d" aria-hidden="true"></canvas>
+
+            <!-- Always-Active 3D Rotating Golden NAKAYA Medallion & Gyro Rings -->
+            <div class="holo-rings" aria-hidden="true">
+              <span class="holo-ring holo-ring--1"></span>
+              <span class="holo-ring holo-ring--2"></span>
+              <span class="holo-ring holo-ring--3"></span>
+            </div>
+
+            <div class="holo-coin" id="holoCoin">
+              <div class="holo-coin__glow" aria-hidden="true"></div>
+              <div class="holo-coin__rim">
+                <img src="./assets/img/brand/emblem-320.png" alt="NAKAYA Golden Emblem" />
+                <span class="holo-coin__sheen" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <!-- 5 Interactive 3D Orbiting Category Jewels -->
+            <div class="holo-orbit" id="holoOrbit" aria-label="3D Product Categories">
+              <a href="#cosmetics" class="orbit-jewel" data-idx="0" data-label="01 · Cosmetics (රූපලාවණ්‍ය)">
+                <img src="./assets/img/3d/cosmetics.jpg" alt="" />
+                <span>Cosmetics</span>
+              </a>
+              <a href="#spices" class="orbit-jewel" data-idx="1" data-label="02 · කුළු බඩු (Spices)">
+                <img src="./assets/img/3d/spices.jpg" alt="" />
+                <span>කුළු බඩු</span>
+              </a>
+              <a href="#clothing" class="orbit-jewel" data-idx="2" data-label="03 · MAS ඇඳුම් (Clothing)">
+                <img src="./assets/img/3d/clothing.jpg" alt="" />
+                <span>MAS ඇඳුම්</span>
+              </a>
+              <a href="#malu-ambul" class="orbit-jewel" data-idx="3" data-label="04 · මාළු ඇඹුල් (Malu Ambul)">
+                <img src="./assets/img/3d/malu-ambul.jpg" alt="" />
+                <span>මාළු ඇඹුල්</span>
+              </a>
+              <a href="#polos" class="orbit-jewel" data-idx="4" data-label="05 · පොලොස් (Polos Maluwa)">
+                <img src="./assets/img/3d/polos.jpg" alt="" />
+                <span>පොලොස්</span>
+              </a>
+            </div>
+
+            <div class="orb-label" id="orbLabel" role="status" aria-live="polite"></div>
+          </div>
+          <p class="stage3d__hint">3D කාඩ්පතක් මත ක්ලික් කර අදාළ අංශයට යන්න</p>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#worlds" aria-label="Scroll Down"><span></span></a>
+    </section>
+
+    <!-- ===================== MARQUEE ===================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Cosmetics</span><i>✦</i><span>කුළු බඩු</span><i>✦</i><span>ඇඳුම්</span><i>✦</i><span>මාළු ඇඹුල්</span><i>✦</i><span>පොලොස් මාළුව</span><i>✦</i><span>100% Authorized</span><i>✦</i>
+        <span>Cosmetics</span><i>✦</i><span>කුළු බඩු</span><i>✦</i><span>ඇඳුම්</span><i>✦</i><span>මාළු ඇඹුල්</span><i>✦</i><span>පොලොස් මාළුව</span><i>✦</i><span>100% Authorized</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===================== 5 WORLDS (CATEGORY CARDS) ===================== -->
+    <section class="section worlds" id="worlds">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">NAKAYA ලෝක 5</span>
+          <h2 class="h-section">ඔබට අවශ්‍ය සියල්ල, <span class="text-gold">අංශ පහකින්</span></h2>
+          <p class="lead">සෑම අංශයක්ම තත්ත්වය, පිරිසිදුකම සහ විශ්වාසය මත ගොඩනැගී ඇත. ඔබට අවශ්‍ය අංශය තෝරන්න.</p>
+        </header>
+
+        <div class="worlds__grid">
+          <a class="world-card theme-cosmetics reveal" href="#cosmetics" data-tilt="8">
+            <img class="world-card__img" src="./assets/img/3d/cosmetics.jpg" data-fallback="./assets/img/products/gluta-pack.webp" alt="Cosmetics 3D" loading="lazy" />
+            <span class="world-card__shade"></span>
+            <span class="world-card__num">01</span>
+            <span class="world-card__body">
+              <span class="world-card__en">Cosmetics</span>
+              <span class="world-card__si">රූපලාවණ්‍ය නිෂ්පාදන</span>
+            </span>
+            <span class="world-card__go" aria-hidden="true">→</span>
+          </a>
+
+          <a class="world-card theme-spices reveal" data-delay="1" href="#spices" data-tilt="8">
+            <img class="world-card__img" src="./assets/img/3d/spices.jpg" data-fallback="./assets/img/products/spices-1.jpg" alt="Spices 3D" loading="lazy" />
+            <span class="world-card__shade"></span>
+            <span class="world-card__num">02</span>
+            <span class="world-card__tag">Advance Payment</span>
+            <span class="world-card__body">
+              <span class="world-card__en">Spices</span>
+              <span class="world-card__si">කුළු බඩු</span>
+            </span>
+            <span class="world-card__go" aria-hidden="true">→</span>
+          </a>
+
+          <a class="world-card theme-clothing reveal" data-delay="2" href="#clothing" data-tilt="8">
+            <img class="world-card__img" src="./assets/img/3d/clothing.jpg" data-fallback="./assets/img/products/clothing-2.jpg" alt="Clothing 3D" loading="lazy" />
+            <span class="world-card__shade"></span>
+            <span class="world-card__num">03</span>
+            <span class="world-card__body">
+              <span class="world-card__en">Clothing</span>
+              <span class="world-card__si">ඇඳුම්</span>
+            </span>
+            <span class="world-card__go" aria-hidden="true">→</span>
+          </a>
+
+          <a class="world-card theme-malu reveal" data-delay="3" href="#malu-ambul" data-tilt="8">
+            <img class="world-card__img" src="./assets/img/3d/malu-ambul.jpg" data-fallback="./assets/img/products/malu-ambul-1.jpg" alt="Malu Ambul 3D" loading="lazy" />
+            <span class="world-card__shade"></span>
+            <span class="world-card__num">04</span>
+            <span class="world-card__tag">Advance Payment</span>
+            <span class="world-card__body">
+              <span class="world-card__en">Malu Ambul</span>
+              <span class="world-card__si">මාළු ඇඹුල්</span>
+            </span>
+            <span class="world-card__go" aria-hidden="true">→</span>
+          </a>
+
+          <a class="world-card theme-polos reveal" data-delay="4" href="#polos" data-tilt="8">
+            <img class="world-card__img" src="./assets/img/3d/polos.jpg" data-fallback="./assets/img/products/polos-1.jpg" alt="Polos Maluwa 3D" loading="lazy" />
+            <span class="world-card__shade"></span>
+            <span class="world-card__num">05</span>
+            <span class="world-card__tag">Advance Payment</span>
+            <span class="world-card__body">
+              <span class="world-card__en">Polos Maluwa</span>
+              <span class="world-card__si">පොලොස් මාළුව</span>
+            </span>
+            <span class="world-card__go" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SHOWREEL VIDEO BAND ===================== -->
+    <section class="showreel reveal" aria-label="NAKAYA Showreel">
+      <div class="container">
+        <div class="showreel__frame">
+          <video class="showreel__video" id="showreel" muted loop playsinline preload="none" poster="./assets/img/3d/cosmetics.jpg">
+            <source src="./assets/video/nakaya-worlds.mp4" type="video/mp4" />
+          </video>
+          <div class="showreel__overlay">
+            <span class="eyebrow eyebrow--light">NAKAYA Showreel</span>
+            <h2 class="showreel__title">එක් නාමයක් · <span class="text-gold">ලෝක පහක්</span></h2>
+            <p>සුන්දරත්වය, රසය සහ සුවපහසුව — සියල්ල එකම විශ්වාසනීය තැනකින්.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 01 COSMETICS ===================== -->
+    <section class="section cat theme-cosmetics" id="cosmetics">
+      <div class="cat__art art-cosmetics" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--left reveal">
+          <span class="eyebrow"><b>01</b> Cosmetics · රූපලාවණ්‍ය නිෂ්පාදන</span>
+          <h2 class="h-section">පැහැපත්, දිදුලන සමකට <span class="text-accent">100% අනුමත</span> Nakaya Collagen</h2>
+          <p class="lead">වෙළඳපොළේ ඇති ව්‍යාජ නිෂ්පාදන වලින් වෙන්ව, අප ගෙන්වන්නේ 100% Authorized Original නිෂ්පාදන පමණි.</p>
+        </header>
+
+        <!-- Restored Luxury Korean Skincare Girl Motion-Graphic Video Showcase -->
+        <div class="girl-cinema reveal" data-tilt="5">
+          <div class="girl-cinema__frame">
+            <video class="girl-cinema__video" id="girlVideo" autoplay muted loop playsinline preload="metadata" poster="./assets/video/skincare-girl-poster.jpg">
+              <source src="./assets/video/skincare-girl.mp4" type="video/mp4" />
+            </video>
+            <div class="girl-cinema__veil"></div>
+            <div class="girl-cinema__hud girl-cinema__hud--tl">
+              <span class="hud-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>සුමුදු, දිදුලන පැහැපත් සමක්</span>
+            </div>
+            <div class="girl-cinema__hud girl-cinema__hud--tr">100% අනුමත කොලැජන් සත්කාරය</div>
+            <div class="girl-cinema__caption">
+              <b>Glass-Skin Radiance · Nakaya Gluta Collagen</b>
+              <span>සම ඇතුළතින්ම පෝෂණය කර ස්වභාවික රෝස පැහැපත් දීප්තියක් ලබා දෙයි.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cosmo">
+          <!-- 3D phone with advertising video + Luxury Gluta Collagen Glass Showcase -->
+          <div class="cosmo__media reveal">
+            <div class="phone3d" data-tilt="9">
+              <div class="phone3d__body">
+                <span class="phone3d__notch"></span>
+                <video class="phone3d__video" id="adVideo" muted loop playsinline preload="metadata" poster="./assets/video/nakaya-gluta-ad-poster.jpg">
+                  <source src="./assets/video/nakaya-gluta-ad.mp4" type="video/mp4" />
+                </video>
+                <button class="sound-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="Toggle Sound">
+                  <span class="sound-btn__off">🔇 Tap for Sound</span><span class="sound-btn__on">🔊 Sound On</span>
+                </button>
+              </div>
+              <span class="float-chip float-chip--a"><b>★ 4.9</b> පාරිභෝගික ප්‍රතිචාර</span>
+              <span class="float-chip float-chip--b">100% Authorized</span>
+            </div>
+
+            <!-- Luxury Gluta Collagen Glass 3D Card (Interactive Ice-Cube & Companion Sachet Convergence) -->
+            <figure class="glass-card3d fx-card" data-fx-stage data-tilt="9">
+              <div class="glass-card3d__inner">
+                <img class="fx-primary-bg" src="./assets/img/3d/gluta-glass.jpg" data-fallback="./assets/img/ads/model-white.jpg" alt="Refreshing Pink Nakaya Gluta Collagen Glass" loading="lazy" />
+                <img class="fx-mate fx-mate--corner" src="./assets/img/products/gluta-pack.webp" alt="Nakaya Gluta Collagen Pack" loading="lazy" />
+                <div class="fx-particles" aria-hidden="true">
+                  <span class="fx-ice fx-p1"></span>
+                  <span class="fx-ice fx-p2"></span>
+                  <span class="fx-ice fx-p3"></span>
+                  <span class="fx-ice fx-p4"></span>
+                  <span class="fx-berry fx-p5">🍓</span>
+                  <span class="fx-berry fx-p6">🫧</span>
+                </div>
+                <span class="frame3d__glare"></span>
+                <figcaption class="glass-card3d__caption">
+                  <span class="glass-card3d__pill">✨ Gluta Collagen Drink</span>
+                  <b>නැවුම් රෝස කොලැජන් පානය</b>
+                </figcaption>
+              </div>
+            </figure>
+          </div>
+
+          <!-- Products -->
+          <div class="cosmo__products">
+            <article class="p-card fx-card reveal" data-fx-stage data-tilt="6">
+              <div class="p-card__top">
+                <span class="p-card__meta">පැකට් 30 · Authorized Original</span>
+                <span class="stock stock--in"><span class="stock__dot"></span>In Stock</span>
+              </div>
+              <div class="p-card__stage fx-stage">
+                <img id="glutaMain" class="fx-main-img" src="./assets/img/products/gluta-pink-poster.jpg" alt="Nakaya Gluta Collagen Pink" loading="lazy" />
+                <img id="glutaMate" class="fx-companion-img" src="./assets/img/3d/gluta-glass.jpg" alt="Gluta Collagen Drink Glass" loading="lazy" />
+                <div class="fx-particles" aria-hidden="true">
+                  <span class="fx-ice fx-p1"></span>
+                  <span class="fx-ice fx-p2"></span>
+                  <span class="fx-ice fx-p3"></span>
+                  <span class="fx-ice fx-p4"></span>
+                  <span class="fx-berry fx-p5">🍓</span>
+                  <span class="fx-berry fx-p6">🍇</span>
+                </div>
+              </div>
+              <div class="thumbs" data-target="glutaMain">
+                <button type="button" class="thumb is-active" data-src="./assets/img/products/gluta-pink-poster.jpg" aria-label="Gluta Collagen Pink Poster"><img src="./assets/img/products/gluta-pink-poster.jpg" alt="" /></button>
+                <button type="button" class="thumb" data-src="./assets/img/products/gluta-pack.webp" aria-label="Packshot"><img src="./assets/img/products/gluta-pack.webp" alt="" /></button>
+                <button type="button" class="thumb" data-src="./assets/img/3d/cosmetics.jpg" aria-label="3D Glass and Sachet"><img src="./assets/img/3d/cosmetics.jpg" alt="" /></button>
+                <button type="button" class="thumb" data-src="./assets/img/3d/gluta-glass.jpg" aria-label="Gluta Collagen Glass"><img src="./assets/img/3d/gluta-glass.jpg" alt="" /></button>
+                <button type="button" class="thumb" data-src="./assets/img/products/gluta-ingredients.png" aria-label="Ingredients"><img src="./assets/img/products/gluta-ingredients.png" alt="" /></button>
+                <button type="button" class="thumb" data-src="./assets/img/products/gluta-stock.jpg" aria-label="Real Stock"><img src="./assets/img/products/gluta-stock.jpg" alt="" /></button>
+              </div>
+              <div class="p-card__row">
+                <h3 class="p-card__name">Nakaya Gluta Collagen</h3>
+                <span class="p-card__price">Rs. 5,300</span>
+              </div>
+              <p class="p-card__desc">සමේ පැහැපත් බව, තෙතමනය සහ තරුණ දීප්තිය ඇතුළතින්ම වර්ධනය කරන L-Glutathione, Collagen සහ Grape Seed සාරය අඩංගු උසස්ම මුල් නිෂ්පාදනය.</p>
+              <button type="button" class="btn btn--accent btn--block" data-order="gluta" data-magnetic><span>Buy Now</span></button>
+            </article>
+
+            <article class="p-card p-card--muted fx-card reveal" data-fx-stage data-delay="1" data-tilt="6">
+              <div class="p-card__top">
+                <span class="p-card__meta">පෙති 20 · Authorized Original</span>
+                <span class="stock stock--out"><span class="stock__dot"></span>Out of Stock</span>
+              </div>
+              <div class="p-card__stage fx-stage">
+                <img id="coolMain" class="fx-main-img" src="./assets/img/products/coolvita-1.jpg" alt="Nakaya Cool Vita" loading="lazy" />
+                <img id="coolMate" class="fx-companion-img" src="./assets/img/products/coolvita-2.jpg" alt="Nakaya Cool Vita Tablets" loading="lazy" />
+                <div class="fx-particles" aria-hidden="true">
+                  <span class="fx-ice fx-p1"></span>
+                  <span class="fx-ice fx-p2"></span>
+                  <span class="fx-berry fx-p3">🍑</span>
+                  <span class="fx-berry fx-p4">🍊</span>
+                  <span class="fx-berry fx-p5">🫧</span>
+                  <span class="fx-ice fx-p6"></span>
+                </div>
+              </div>
+              <div class="thumbs" data-target="coolMain">
+                <button type="button" class="thumb is-active" data-src="./assets/img/products/coolvita-1.jpg" aria-label="Cool Vita"><img src="./assets/img/products/coolvita-1.jpg" alt="" /></button>
+                <button type="button" class="thumb" data-src="./assets/img/products/coolvita-2.jpg" aria-label="Cool Vita Details"><img src="./assets/img/products/coolvita-2.jpg" alt="" /></button>
+              </div>
+              <div class="p-card__row">
+                <h3 class="p-card__name">Nakaya Cool Vita</h3>
+                <span class="p-card__price p-card__price--muted">Rs. 3,900</span>
+              </div>
+              <p class="p-card__desc">Collagen 500mg සහ Vitamin C 100mg සමඟ පීච් රසයෙන් යුත් Effervescent පෙති. දැනට තොග අවසන් — ළඟදීම නැවත ලැබේ.</p>
+              <button type="button" class="btn btn--disabled btn--block" disabled aria-disabled="true"><span>Out of Stock</span></button>
+            </article>
+          </div>
+        </div>
+
+        <!-- Authenticity / Anti-Fake Golden Banner -->
+        <div class="trust-gold reveal">
+          <div class="trust-gold__shield" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="rgba(212,175,55,.16)" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 2.75l7.25 3.1v5.65c0 4.65-3.09 8.88-7.25 9.95-4.16-1.07-7.25-5.3-7.25-9.95V5.85L12 2.75z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 12.2l2.1 2.1 4.1-4.3"/></svg>
+          </div>
+          <div class="trust-gold__body">
+            <span class="trust-gold__pill">සත්‍යතා සහතිකය · 100% අනුමත විශ්වාසය</span>
+            <h3 class="trust-gold__title">ව්‍යාජ නිෂ්පාදන වලින් ප්‍රවේශම් වන්න — 100% Authorized Original පමණි</h3>
+            <p class="trust-gold__text">"වෙළඳපොළේ බොහෝ තැන්වල <mark>රු. 3,500, රු. 4,000, රු. 4,300</mark> වැනි අඩු මිල ගණන් වලට <mark>ව්‍යාජ (Fake)</mark> නිෂ්පාදන අලෙවි වේ. නමුත් අපි කිසිවිටෙකත් ව්‍යාජ නිෂ්පාදන අලෙවි නොකරන්නෙමු. අප ගෙන්වන්නේ <mark>100% Authorized Original</mark> නිෂ්පාදන පමණි. අපගේ විශ්වාසවන්තභාවය ගැන සැකයක් ඇත්නම්, අපෙන් නිෂ්පාදන ලබාගත් පාරිභෝගිකයන්ගේ සැබෑ අදහස් <mark>(Customer Feedback)</mark> පහළින් බලන්න."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 SPICES ===================== -->
+    <section class="section cat theme-spices" id="spices">
+      <div class="cat__art art-spices" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="container showcase">
+        <div class="showcase__media reveal">
+          <div class="frame3d fx-card" data-fx-stage data-tilt="9">
+            <div class="frame3d__inner">
+              <img class="fx-primary-bg" src="./assets/img/products/spices-1.jpg" alt="Sri Lankan Spices - Nakaya" loading="lazy" />
+              <img class="fx-mate" src="./assets/img/3d/spices.jpg" alt="3D Ceylon Spices Podium" loading="lazy" />
+              <div class="fx-particles" aria-hidden="true">
+                <span class="fx-berry fx-p1">🌶️</span>
+                <span class="fx-berry fx-p2">✨</span>
+                <span class="fx-berry fx-p3">🌿</span>
+                <span class="fx-berry fx-p4">🧄</span>
+                <span class="fx-berry fx-p5">🌶️</span>
+                <span class="fx-berry fx-p6">⭐</span>
+              </div>
+              <span class="frame3d__glare"></span>
+            </div>
+            <span class="float-chip float-chip--a">🌶️ නැවුම් සහ පිරිසිදු</span>
+            <span class="float-chip float-chip--b float-chip--warn">Advance Payment</span>
+          </div>
+        </div>
+
+        <div class="showcase__info reveal" data-delay="1">
+          <span class="eyebrow"><b>02</b> Spices · කුළු බඩු</span>
+          <h2 class="h-section">සුවඳින් සහ රසයෙන් පිරුණු <span class="text-accent">පිරිසිදු ශ්‍රී ලාංකීය කුළු බඩු</span></h2>
+          <p class="lead">කුරුඳු, ගම්මිරිස්, එනසාල්, කරාබු නැටි, කහ, මිරිස්, සුදු ළූණු, ඉඟුරු සහ සේර වැනි ඔබේ මුළුතැන්ගෙයට අවශ්‍ය කුළු බඩු, නැවුම්ව සහ පිරිසිදුව.</p>
+          <ul class="ticks">
+            <li>නැවුම් සහ පිරිසිදු උසස් තත්ත්වය</li>
+            <li>ඔබට අවශ්‍ය ප්‍රමාණයට ඇණවුම් කළ හැක</li>
+            <li>ආරක්ෂිතව ඇසුරුම් කර නිවසටම බෙදාහැරීම</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span class="price__label">Price</span><span class="price__value">Negotiable</span></div>
+            <span class="badge badge--advance">⚠ Advance Payment Required</span>
+          </div>
+          <p class="advance-note">මෙම නිෂ්පාදනය ඇණවුම් කිරීමට <b>මුදල් කලින් ගෙවිය යුතුය.</b> ගෙවීම තහවුරු වූ පසු නැවුම්ව ඇසුරුම් කර එවනු ලැබේ.</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn--accent" data-order="spices" data-magnetic><span>Order Now</span></button>
+            <a href="#advance" class="btn btn--ghost"><span>How to Pay</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 CLOTHING ===================== -->
+    <section class="section cat theme-clothing" id="clothing">
+      <div class="cat__art art-clothing" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="container showcase showcase--reverse">
+        <div class="showcase__media reveal">
+          <div class="mas-duo fx-card" data-fx-stage>
+            <div class="frame3d mas-duo__wide" data-tilt="9">
+              <div class="frame3d__inner frame3d__inner--mas">
+                <img src="./assets/img/3d/clothing.jpg" alt="MAS Bottoms 3D Podium - Navy Yellow & Black Red" loading="lazy" />
+                <span class="frame3d__glare"></span>
+              </div>
+              <span class="float-chip float-chip--a">MAS Bottom · නේවි · කළු</span>
+            </div>
+            <div class="frame3d mas-duo__tall" data-tilt="9">
+              <div class="frame3d__inner frame3d__inner--mas-tall">
+                <img src="./assets/img/3d/mas-bottoms-2.jpg" alt="MAS Bottoms Studio - Standing and Folded" loading="lazy" />
+                <span class="frame3d__glare"></span>
+              </div>
+              <span class="float-chip float-chip--b">කහ සහ රතු ඉරි</span>
+            </div>
+            <div class="fx-particles fx-particles--outer" aria-hidden="true">
+              <span class="fx-stripe fx-stripe--yellow fx-p1"></span>
+              <span class="fx-stripe fx-stripe--red fx-p2"></span>
+              <span class="fx-tag-chip fx-p3">MAS</span>
+              <span class="fx-stripe fx-stripe--yellow fx-p4"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase__info reveal" data-delay="1">
+          <span class="eyebrow"><b>03</b> Clothing · ඇඳුම්</span>
+          <h2 class="h-section">සුවපහසු සහ කල් පවතින <span class="text-accent">ක්‍රීඩා ඇඳුම්</span></h2>
+          <h3 class="product-title">MAS Bottom · Sports Track Pants</h3>
+          <p class="lead">නේවි නිල් සහ කළු පැහැයෙන්, කහ සහ රතු ඉරි සහිත, දිනපතා භාවිතයට සහ ක්‍රීඩාවට සුදුසු උසස් තත්ත්වයේ MAS ට්‍රැක් බොටම් (Track Bottoms).</p>
+          <ul class="ticks">
+            <li>සැහැල්ලු සහ සුවපහසු රෙදි</li>
+            <li>වර්ණ කිහිපයකින් තෝරාගත හැක</li>
+            <li>ඔබේ ප්‍රමාණය (Size) WhatsApp හරහා තහවුරු කරගන්න</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span class="price__label">Price</span><span class="price__value">Negotiable</span></div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn--accent" data-order="clothing" data-magnetic><span>Order Now</span></button>
+            <a href="https://wa.me/94702645068" target="_blank" rel="noopener noreferrer" class="btn btn--ghost"><span>Ask on WhatsApp</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 MALU AMBUL ===================== -->
+    <section class="section cat theme-malu" id="malu-ambul">
+      <div class="cat__art art-malu" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="container showcase">
+        <div class="showcase__media reveal">
+          <div class="frame3d fx-card" data-fx-stage data-tilt="9">
+            <div class="frame3d__inner">
+              <img class="fx-primary-bg" src="./assets/img/products/malu-ambul-1.jpg" alt="Malu Ambul Thiyal - Nakaya" loading="lazy" />
+              <img class="fx-mate" src="./assets/img/3d/malu-ambul.jpg" alt="3D Malu Ambul Clay Pot" loading="lazy" />
+              <div class="fx-particles" aria-hidden="true">
+                <span class="fx-berry fx-p1">🌿</span>
+                <span class="fx-berry fx-p2">🌶️</span>
+                <span class="fx-berry fx-p3">🍃</span>
+                <span class="fx-berry fx-p4">🔥</span>
+                <span class="fx-berry fx-p5">🌿</span>
+                <span class="fx-berry fx-p6">✨</span>
+              </div>
+              <span class="frame3d__glare"></span>
+              <span class="steam" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <span class="float-chip float-chip--a">🍲 ගෙදර රසයටම</span>
+            <span class="float-chip float-chip--b float-chip--warn">Advance Payment</span>
+          </div>
+        </div>
+
+        <div class="showcase__info reveal" data-delay="1">
+          <span class="eyebrow"><b>04</b> Malu Ambul · මාළු ඇඹුල්</span>
+          <h2 class="h-section">දකුණේ සාම්ප්‍රදායික රසයට හැදූ <span class="text-accent">මාළු ඇඹුල් තියල්</span></h2>
+          <p class="lead">ගොරකා, ගම්මිරිස් සහ කුළු බඩු සමඟ මැටි හට්ටියේ සෙමින් පිසූ, ගෙදර රසයෙන්ම සකස් කළ රසවත් මාළු ඇඹුල්.</p>
+          <ul class="ticks">
+            <li>ඔබේ ඇණවුමට අනුව නැවුම්ව සකස් කෙරේ</li>
+            <li>සාම්ප්‍රදායික මැටි හට්ටියේ රසය</li>
+            <li>පිරිසිදුව සහ ආරක්ෂිතව ඇසුරුම් කෙරේ</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span class="price__label">Price</span><span class="price__value">Negotiable</span></div>
+            <span class="badge badge--advance">⚠ Advance Payment Required</span>
+          </div>
+          <p class="advance-note">මාළු ඇඹුල් ඇණවුම් කිරීමට <b>මුදල් කලින් ගෙවිය යුතුය.</b> ගෙවීම තහවුරු වූ පසුව පමණක් ඔබ වෙනුවෙන් නැවුම්ව පිසිනු ලැබේ.</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn--accent" data-order="maluambul" data-magnetic><span>Order Now</span></button>
+            <a href="#advance" class="btn btn--ghost"><span>How to Pay</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 05 POLOS MALUWA ===================== -->
+    <section class="section cat theme-polos" id="polos">
+      <div class="cat__art art-polos" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="container showcase showcase--reverse">
+        <div class="showcase__media reveal">
+          <div class="frame3d fx-card" data-fx-stage data-tilt="9">
+            <div class="frame3d__inner">
+              <img class="fx-primary-bg" src="./assets/img/products/polos-1.jpg" alt="Polos Maluwa - Nakaya" loading="lazy" />
+              <img class="fx-mate" src="./assets/img/3d/polos.jpg" alt="3D Polos Maluwa Terracotta Pot" loading="lazy" />
+              <div class="fx-particles" aria-hidden="true">
+                <span class="fx-berry fx-p1">🥥</span>
+                <span class="fx-berry fx-p2">🌿</span>
+                <span class="fx-berry fx-p3">🍃</span>
+                <span class="fx-berry fx-p4">🌶️</span>
+                <span class="fx-berry fx-p5">🔥</span>
+                <span class="fx-berry fx-p6">✨</span>
+              </div>
+              <span class="frame3d__glare"></span>
+              <span class="steam" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <span class="float-chip float-chip--a">🥥 පොල්කිරි රසට</span>
+            <span class="float-chip float-chip--b float-chip--warn">Advance Payment</span>
+          </div>
+        </div>
+
+        <div class="showcase__info reveal" data-delay="1">
+          <span class="eyebrow"><b>05</b> Polos Maluwa · පොලොස් මාළුව</span>
+          <h2 class="h-section">පොල්කිරි රසට හැදූ <span class="text-accent">ගෙදර පොලොස් මාළුව</span></h2>
+          <p class="lead">ළපටි කොස් (පොලොස්), පොල්කිරි සහ ශ්‍රී ලාංකීය කුළු බඩු සමඟ ගෙදර රසයටම පිසූ රසවත් පොලොස් මාළුව.</p>
+          <ul class="ticks">
+            <li>ඔබේ ඇණවුමට අනුව නැවුම්ව පිසිනු ලැබේ</li>
+            <li>ගෙදර රසයටම, පිරිසිදුව සකස් කෙරේ</li>
+            <li>ආරක්ෂිතව ඇසුරුම් කර බෙදාහැරීම</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span class="price__label">Price</span><span class="price__value">Negotiable</span></div>
+            <span class="badge badge--advance">⚠ Advance Payment Required</span>
+          </div>
+          <p class="advance-note">පොලොස් මාළුව ඇණවුම් කිරීමට <b>මුදල් කලින් ගෙවිය යුතුය.</b> ගෙවීම තහවුරු වූ පසුව පමණක් ඔබ වෙනුවෙන් නැවුම්ව පිසිනු ලැබේ.</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn--accent" data-order="polos" data-magnetic><span>Order Now</span></button>
+            <a href="#advance" class="btn btn--ghost"><span>How to Pay</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ADVANCE PAYMENT POLICY ===================== -->
+    <section class="section advance" id="advance">
+      <div class="container">
+        <div class="advance__card reveal">
+          <div class="advance__art" aria-hidden="true">
+            <img src="./assets/img/3d/advance-pay.jpg" data-fallback="./assets/img/brand/emblem-320.png" alt="" loading="lazy" />
+          </div>
+          <div class="advance__body">
+            <span class="trust-gold__pill">වැදගත් දැනුම්දීම · Advance Payment</span>
+            <h2 class="advance__title">කලින් ගෙවීම පිළිබඳ <span class="text-gold">වැදගත් දැනුම්දීම</span></h2>
+            <p class="advance__lead">
+              <b>මාළු ඇඹුල්, කුළු බඩු සහ පොලොස් මාළුව</b> ඔබගේ ඇණවුමට අනුවම නැවුම්ව සකස් කරන බැවින්, මෙම නිෂ්පාදන තුන ඇණවුම් කිරීමේදී <b>මුදල් කලින් ගෙවිය යුතුය.</b> ගෙවීම තහවුරු වූ පසුව පමණක් ඔබගේ ඇණවුම සකස් කර එවනු ලැබේ.
+            </p>
+            <div class="advance__items">
+              <span>🐟 මාළු ඇඹුල්</span><span>🌶️ කුළු බඩු</span><span>🥘 පොලොස් මාළුව</span>
+            </div>
+            <p class="advance__small">මෙම කලින් ගෙවීමේ නීතිය අදාළ වන්නේ ඉහත නිෂ්පාදන තුන සඳහා පමණි.</p>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal" data-tilt="8">
+            <span class="step__num">1</span>
+            <h3>ඇණවුම යවන්න</h3>
+            <p>පහත Order Form එක හෝ WhatsApp හරහා ඔබට අවශ්‍ය නිෂ්පාදනය සහ ප්‍රමාණය අපට දන්වන්න.</p>
+          </li>
+          <li class="step reveal" data-delay="1" data-tilt="8">
+            <span class="step__num">2</span>
+            <h3>මිල තහවුරු කරගන්න</h3>
+            <p>මිල සාකච්ඡා කර, ගෙවීම් විස්තර අපි WhatsApp හරහා ඔබට ලබා දෙන්නෙමු.</p>
+          </li>
+          <li class="step reveal" data-delay="2" data-tilt="8">
+            <span class="step__num">3</span>
+            <h3>කලින් ගෙවන්න</h3>
+            <p>මුදල් ගෙවා, ගෙවීම් රිසිට්පත (Slip) WhatsApp මගින් අපට එවන්න.</p>
+          </li>
+          <li class="step reveal" data-delay="3" data-tilt="8">
+            <span class="step__num">4</span>
+            <h3>නිවසටම ලබාගන්න</h3>
+            <p>ගෙවීම තහවුරු වූ පසු නැවුම්ව සකස් කර ඔබේ නිවසටම එවනු ලැබේ.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== ORDER FORM (WHATSAPP CHECKOUT) ===================== -->
+    <section class="section order" id="order">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">සෘජු ඇණවුම් සේවාව</span>
+          <h2 class="h-section">WhatsApp මගින් <span class="text-gold">ඉක්මනින් ඇණවුම් කරන්න</span></h2>
+          <p class="lead">පහත තොරතුරු සම්පූර්ණ කර Send Now ඔබන්න. ඔබගේ ඇණවුම සෘජුවම අපගේ WhatsApp (+94 70 264 5068) වෙත යොමු වේ.</p>
+        </header>
+
+        <form class="order-card reveal" id="orderForm" novalidate autocomplete="on">
+          <!-- Anti-bot honeypot (invisible to real users) -->
+          <div class="hp-trap" aria-hidden="true">
+            <label for="orderHp">Leave blank</label>
+            <input id="orderHp" name="website_hp" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="order-card__left">
+            <span class="field-label">Select Product</span>
+            <div class="choices" id="productChoices" role="radiogroup" aria-label="Select Product">
+              <label class="choice">
+                <input type="radio" name="product" value="gluta" checked />
+                <span class="choice__box">
+                  <img src="./assets/img/products/gluta-pack.webp" alt="" />
+                  <span class="choice__txt"><b>Nakaya Gluta Collagen</b><small>Rs. 5,300 · Cosmetics</small></span>
+                  <span class="stock stock--in stock--xs">In Stock</span>
+                </span>
+              </label>
+              <label class="choice choice--disabled">
+                <input type="radio" name="product" value="coolvita" disabled />
+                <span class="choice__box">
+                  <img src="./assets/img/products/coolvita-1.jpg" alt="" />
+                  <span class="choice__txt"><b>Nakaya Cool Vita</b><small>Rs. 3,900 · Cosmetics</small></span>
+                  <span class="stock stock--out stock--xs">Out of Stock</span>
+                </span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="product" value="spices" />
+                <span class="choice__box">
+                  <img src="./assets/img/products/spices-1.jpg" alt="" />
+                  <span class="choice__txt"><b>කුළු බඩු (Spices)</b><small>Negotiable · Advance</small></span>
+                  <span class="stock stock--adv stock--xs">Advance</span>
+                </span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="product" value="clothing" />
+                <span class="choice__box">
+                  <img src="./assets/img/3d/clothing.jpg" alt="" />
+                  <span class="choice__txt"><b>MAS Bottom (Track Pants)</b><small>Negotiable · Clothing</small></span>
+                  <span class="stock stock--in stock--xs">In Stock</span>
+                </span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="product" value="maluambul" />
+                <span class="choice__box">
+                  <img src="./assets/img/products/malu-ambul-1.jpg" alt="" />
+                  <span class="choice__txt"><b>මාළු ඇඹුල් (Malu Ambul)</b><small>Negotiable · Advance</small></span>
+                  <span class="stock stock--adv stock--xs">Advance</span>
+                </span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="product" value="polos" />
+                <span class="choice__box">
+                  <img src="./assets/img/products/polos-1.jpg" alt="" />
+                  <span class="choice__txt"><b>පොලොස් මාළුව (Polos)</b><small>Negotiable · Advance</small></span>
+                  <span class="stock stock--adv stock--xs">Advance</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="qty-row">
+              <span class="field-label">Quantity</span>
+              <div class="qty">
+                <button type="button" id="qtyMinus" aria-label="Decrease Quantity">−</button>
+                <input type="number" id="qty" value="1" min="1" max="50" readonly aria-label="Quantity" />
+                <button type="button" id="qtyPlus" aria-label="Increase Quantity">+</button>
+              </div>
+            </div>
+
+            <div class="summary">
+              <div class="summary__head"><h3>Order Summary</h3><span class="stock stock--in stock--xs" id="sumStock">In Stock</span></div>
+              <dl>
+                <div><dt>Selected Product</dt><dd id="sumName">Nakaya Gluta Collagen</dd></div>
+                <div><dt>Unit Price</dt><dd id="sumUnit">Rs. 5,300</dd></div>
+                <div><dt>Quantity</dt><dd id="sumQty">1</dd></div>
+                <div><dt>Payment</dt><dd id="sumPay">Standard</dd></div>
+              </dl>
+              <div class="summary__total"><span>Total Price</span><strong id="sumTotal">Rs. 5,300</strong></div>
+            </div>
+          </div>
+
+          <div class="order-card__right">
+            <div class="advance-alert" id="advanceAlert" hidden>
+              <div class="advance-alert__icon">⚠</div>
+              <div>
+                <b>Advance Payment Required</b>
+                <p>මෙම නිෂ්පාදනය සඳහා <b>මුදල් කලින් ගෙවිය යුතුය.</b> මිල සහ ගෙවීම් විස්තර WhatsApp හරහා ලබා දෙනු ලැබේ. ගෙවීම තහවුරු වූ පසුව පමණක් ඇණවුම සකස් කෙරේ.</p>
+                <label class="agree">
+                  <input type="checkbox" id="agreeAdvance" />
+                  <span>I agree to pay in advance <small>(මුදල් කලින් ගෙවීමට එකඟ වෙමි)</small></span>
+                </label>
+                <p class="field-error" id="agreeError" hidden></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="cName">Full Name (නම) <i>*</i></label>
+              <input id="cName" type="text" maxlength="80" autocomplete="name" placeholder="උදා: සඳුනි පෙරේරා" required />
+              <p class="field-error" id="nameError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="cAddress">Delivery Address (ලිපිනය) <i>*</i></label>
+              <textarea id="cAddress" rows="3" maxlength="240" autocomplete="street-address" placeholder="උදා: නො. 45, ගාලු පාර, කොළඹ 03" required></textarea>
+              <p class="field-error" id="addressError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="cPhone">Phone Number (දුරකථන අංකය) <i>*</i></label>
+              <input id="cPhone" type="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="07X XXX XXXX" required />
+              <p class="field-error" id="phoneError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="cNote">Order Note (සටහන)</label>
+              <input id="cNote" type="text" maxlength="160" placeholder="උදා: Size / වර්ණය / බර (ග්‍රෑම්)" />
+            </div>
+
+            <button type="submit" class="btn btn--wa btn--lg btn--block" id="sendBtn" data-magnetic>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.52 2 2.06 6.46 2.06 11.97c0 1.77.47 3.49 1.35 5L2 22l5.17-1.36a9.9 9.9 0 0 0 4.86 1.24h.01c5.51 0 9.97-4.46 9.97-9.97A9.93 9.93 0 0 0 12.04 2Zm5.8 14.13c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3-1.3-4.97-4.33-5.13-4.53-.14-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.05-2.48.27-.3.59-.37.8-.37l.58.01c.19 0 .44-.07.69.52.25.61.86 2.1.94 2.25.08.16.13.34.02.55-.1.2-.16.33-.31.51l-.47.55c-.16.16-.32.33-.14.64.17.31.78 1.3 1.67 2.1 1.16 1.03 2.13 1.34 2.44 1.5.31.16.48.13.67-.08.19-.2.78-.9.98-1.22.2-.31.41-.26.69-.16.28.11 1.8.85 2.11 1 .31.16.52.23.59.36.08.13.08.73-.17 1.44Z"/></svg>
+              <span>Send Now</span>
+            </button>
+            <p class="order-hint">🔒 ඔබගේ දත්ත බාහිර සර්වර් වල ගබඩා නොවන අතර සෘජුවම අපගේ නිල WhatsApp (+94 70 264 5068) වෙත යොමු කෙරේ.</p>
+            <div class="redirect-note" id="redirectNote" hidden>
+              WhatsApp වෙත යොමු වෙමින් පවතී… <a id="waFallback" href="#" target="_blank" rel="noopener noreferrer">මෙතැන ක්ලික් කරන්න</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow">සැබෑ පාරිභෝගික සාක්ෂි</span>
+            <h2 class="h-section">අපෙන් ලබාගත් අයගේ <span class="text-gold">සැබෑ අදහස්</span></h2>
+          </div>
+          <div class="rating-pill"><strong>4.9</strong><span class="stars">★★★★★</span><small>පාරිභෝගික ප්‍රතිචාර</small></div>
+        </header>
+
+        <div class="reviews__grid" id="reviewsGrid">
+          <article class="review reveal" data-tilt="5">
+            <div class="review__top"><span class="stars">★★★★★</span><span class="verified">✓ Verified Buyer</span></div>
+            <p>"වෙළඳපොළේ ව්‍යාජ නිෂ්පාදන ගැන බයෙන් හිටියේ. NAKAYA වලින් ගත්ත Gluta Collagen එක 100% මුල්ම ඇසුරුමක්. සති කිහිපයකින් සමේ ලස්සන දීප්තියක් දැනුණා."</p>
+            <div class="review__who"><span class="avatar">ස</span><div><b>සඳුනි පෙරේරා</b><small>කොළඹ · Cosmetics</small></div></div>
+          </article>
+          <article class="review reveal" data-delay="1" data-tilt="5">
+            <div class="review__top"><span class="stars">★★★★★</span><span class="verified">✓ Verified Buyer</span></div>
+            <p>"මාළු ඇඹුල් එක හරියටම අම්මා හදන රසයි. කලින් ගෙවලා ඇණවුම් කළාම නැවුම්ව හදලා ආරක්ෂිතව ගෙදරටම එව්වා."</p>
+            <div class="review__who"><span class="avatar">නි</span><div><b>නිමේෂා රත්නායක</b><small>ගාල්ල · මාළු ඇඹුල්</small></div></div>
+          </article>
+          <article class="review reveal" data-delay="2" data-tilt="5">
+            <div class="review__top"><span class="stars">★★★★★</span><span class="verified">✓ Verified Buyer</span></div>
+            <p>"කුළු බඩු හරිම සුවඳයි, පිරිසිදුයි. කෑම වල රසය වෙනස්ම විදිහකට ආවා. WhatsApp සේවාවත් හරිම සුහදශීලීයි."</p>
+            <div class="review__who"><span class="avatar">දි</span><div><b>දිල්හානි ජයසිංහ</b><small>මහනුවර · කුළු බඩු</small></div></div>
+          </article>
+          <article class="review reveal" data-delay="3" data-tilt="5">
+            <div class="review__top"><span class="stars">★★★★★</span><span class="verified">✓ Verified Buyer</span></div>
+            <p>"Track pants දෙකක් ගත්තා. රෙදි සැහැල්ලුයි, සුවපහසුයි. Size එක WhatsApp එකෙන් අහලා හරියටම ගැලපෙන එක එව්වා."</p>
+            <div class="review__who"><span class="avatar">කා</span><div><b>කාවින්ද වික්‍රමසිංහ</b><small>ගම්පහ · ඇඳුම්</small></div></div>
+          </article>
+        </div>
+
+        <div class="review-form-wrap reveal">
+          <h3>ඔබේ අදහසත් මෙහි එක් කරන්න</h3>
+          <p class="muted">NAKAYA පිළිබඳ ඔබේ අත්දැකීම අනෙක් පාරිභෝගිකයන් සමඟ බෙදාගන්න.</p>
+          <form id="reviewForm" class="review-form" novalidate>
+            <div class="hp-trap" aria-hidden="true">
+              <label for="reviewHp">Leave blank</label>
+              <input id="reviewHp" name="review_hp" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="field">
+              <label for="rName">Name (ඔබේ නම) <i>*</i></label>
+              <input id="rName" type="text" maxlength="60" placeholder="උදා: හෂිනි සිල්වා" />
+            </div>
+            <div class="field">
+              <span class="field-label">Star Rating</span>
+              <div class="star-select" id="starSelect" role="radiogroup" aria-label="Star Rating">
+                <button type="button" data-v="1" aria-label="1 Star">★</button>
+                <button type="button" data-v="2" aria-label="2 Stars">★</button>
+                <button type="button" data-v="3" aria-label="3 Stars">★</button>
+                <button type="button" data-v="4" aria-label="4 Stars">★</button>
+                <button type="button" data-v="5" aria-label="5 Stars">★</button>
+                <span id="starText">5 / 5</span>
+              </div>
+            </div>
+            <div class="field field--full">
+              <label for="rComment">Feedback / Comment (ඔබේ අදහස) <i>*</i></label>
+              <textarea id="rComment" rows="3" maxlength="400" placeholder="ඔබේ අදහස මෙහි ලියන්න..."></textarea>
+            </div>
+            <p class="field-error field--full" id="reviewError" hidden></p>
+            <p class="field-ok field--full" id="reviewOk" hidden></p>
+            <div class="field--full review-form__actions">
+              <button type="submit" class="btn btn--gold" data-magnetic><span>Submit Review</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#home">
+          <span class="brand__mark"><img src="./assets/img/brand/emblem-320.png" alt="NAKAYA" /></span>
+          <span class="brand__text"><span class="brand__name">NAKAYA</span><span class="brand__tag">සියල්ල එකම තැනකින්</span></span>
+        </a>
+        <p>NAKAYA යනු 100% අනුමත Cosmetics, පිරිසිදු කුළු බඩු, ඇඳුම් සහ ගෙදර රසයට හැදූ ආහාර ශ්‍රී ලංකාව පුරා විශ්වාසයෙන් යුතුව ලබා දෙන නාමයයි.</p>
+        <div class="footer__cats">
+          <a href="#cosmetics">Cosmetics</a><a href="#spices">කුළු බඩු</a><a href="#clothing">ඇඳුම්</a><a href="#malu-ambul">මාළු ඇඹුල්</a><a href="#polos">පොලොස් මාළුව</a>
+        </div>
+      </div>
+
+      <div class="footer__contacts">
+        <a class="contact" href="https://wa.me/94702645068" target="_blank" rel="noopener noreferrer">
+          <span class="contact__ico contact__ico--wa"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.52 2 2.06 6.46 2.06 11.97c0 1.77.47 3.49 1.35 5L2 22l5.17-1.36a9.9 9.9 0 0 0 4.86 1.24h.01c5.51 0 9.97-4.46 9.97-9.97A9.93 9.93 0 0 0 12.04 2Zm5.8 14.13c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3-1.3-4.97-4.33-5.13-4.53-.14-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.05-2.48.27-.3.59-.37.8-.37l.58.01c.19 0 .44-.07.69.52.25.61.86 2.1.94 2.25.08.16.13.34.02.55-.1.2-.16.33-.31.51l-.47.55c-.16.16-.32.33-.14.64.17.31.78 1.3 1.67 2.1 1.16 1.03 2.13 1.34 2.44 1.5.31.16.48.13.67-.08.19-.2.78-.9.98-1.22.2-.31.41-.26.69-.16.28.11 1.8.85 2.11 1 .31.16.52.23.59.36.08.13.08.73-.17 1.44Z"/></svg></span>
+          <span><small>Phone / WhatsApp</small><b>+94 70 264 5068</b></span>
+        </a>
+        <a class="contact" href="tel:+94702645068">
+          <span class="contact__ico"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+          <span><small>Call</small><b>070 264 5068</b></span>
+        </a>
+        <a class="contact" href="mailto:peemy580@gmail.com">
+          <span class="contact__ico"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 7l8.9 6a2 2 0 0 0 2.2 0L21 7M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z"/></svg></span>
+          <span><small>Email</small><b>peemy580@gmail.com</b></span>
+        </a>
+        <a class="contact" href="https://web.facebook.com/profile.php?id=61583958984445" target="_blank" rel="noopener noreferrer">
+          <span class="contact__ico contact__ico--fb"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M22.7 0H1.3C.6 0 0 .6 0 1.3v21.4c0 .7.6 1.3 1.3 1.3h11.5v-9.3H9.7v-3.6h3.1V8.4c0-3.1 1.9-4.8 4.7-4.8 1.3 0 2.5.1 2.8.1v3.2h-1.9c-1.5 0-1.8.7-1.8 1.8v2.3h3.6l-.5 3.6h-3.1V24h6.1c.7 0 1.3-.6 1.3-1.3V1.3C24 .6 23.4 0 22.7 0z"/></svg></span>
+          <span><small>Facebook</small><b>NAKAYA Official</b></span>
+        </a>
+        <a class="contact" href="https://www.tiktok.com/@keshandhiruksha?_r=1&amp;_t=ZS-9ByJiZ2o2ga" target="_blank" rel="noopener noreferrer">
+          <span class="contact__ico contact__ico--tt"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.3V2h-3.4v13.7a2.9 2.9 0 0 1-5.2 1.7 2.9 2.9 0 0 1 3.2-4.5V9.4a6.3 6.3 0 0 0-1-.1A6.3 6.3 0 1 0 15.7 15.7V8.8a8.3 8.3 0 0 0 4.8 1.5V6.9a4.8 4.8 0 0 1-.9-.2Z"/></svg></span>
+          <span><small>TikTok</small><b>@keshandhiruksha</b></span>
+        </a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> NAKAYA. All rights reserved.</p>
+      <p>Cosmetics · කුළු බඩු · ඇඳුම් · මාළු ඇඹුල් · පොලොස් මාළුව — ශ්‍රී ලංකාව</p>
+    </div>
+  </footer>
+
+  <script src="./js/three.min.js" defer></script>
+  <script src="./js/scene3d.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
